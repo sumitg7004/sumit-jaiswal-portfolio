@@ -1,22 +1,49 @@
-# Sumit Jaiswal Portfolio
+# Sumit Jaiswal | Professional Portfolio
 
-A responsive, modern portfolio website built with HTML and CSS. The profile portrait is stored in `assets/profile.png`.
+Welcome to my professional portfolio repository.
 
-## Publish with GitHub Pages
+This website showcases my professional experience, technical skills, Power BI projects, certifications, and career journey in MIS Reporting and Data Analytics.
 
-1. Sign in to GitHub and create a **new public repository** (for example, `sumit-jaiswal-portfolio`).
-2. Upload `index.html` and the `assets` folder. Keep the folder structure unchanged.
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Wait for GitHub Pages to publish. Your website address will look like:
-   `https://YOUR-GITHUB-USERNAME.github.io/sumit-jaiswal-portfolio/`
-7. Add that published URL to LinkedIn's **Contact info → Website** section.
+## 🌐 Live Portfolio
 
-## Personalise before publishing
+[Visit My Portfolio](https://sumitg7004.github.io/sumit-jaiswal-portfolio/)
 
-- GitHub profile is linked in the Contact section: https://github.com/sumitg7004/sumitg7004
-- Add links or screenshots for each Power BI project when you publish them.
-- Review all dates and contact details before making the site public.
+## 👨‍💻 About Me
 
-The site uses no paid libraries or build tools. It can be edited directly in `index.html`.
+MIS Executive | Data Analyst | Power BI Developer
+
+I have 12+ years of professional experience in business operations, accounts, billing, financial reconciliation, and MIS reporting.
+
+## 🛠️ Technical Skills
+
+- Microsoft Power BI
+- Microsoft Excel
+- SQL & PostgreSQL
+- DAX & Power Query
+- Microsoft Fabric
+- TallyPrime
+- Data Analytics
+
+## 📊 Projects
+
+- E-Commerce Sales Dashboard
+- HR Analytics Dashboard
+- Customer Behavior Analytics
+- Mobile Sales Dashboard
+- Shopping Dashboard
+
+## 📁 Repository Structure
+
+- `index.html` - Portfolio website
+- `profile.png` - Professional profile photograph
+- `README.md` - Repository documentation
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sumit-jaiswal-280a2619a/
+- GitHub: https://github.com/sumitg7004
+- Portfolio: https://sumitg7004.github.io/sumit-jaiswal-portfolio/
+
+---
+
+Thank you for visiting my portfolio!
